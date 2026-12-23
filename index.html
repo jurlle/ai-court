@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محكمة الذكاء الاصطناعي</title>
+<meta name="description" content="احكم في 10 قضايا عن الذكاء الاصطناعي، واجه الدليل المفاجئ، واعرف أي قاضٍ أنت.">
+<meta property="og:title" content="محكمة الذكاء الاصطناعي">
+<meta property="og:description" content="احكم في 10 قضايا عن الذكاء الاصطناعي، واجه الدليل المفاجئ، واعرف أي قاضٍ أنت.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Lalezar&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--g1:#dcdcde;--g2:#b4b5b9;--g3:#77797f;--k:#000;--k2:#1d1d1f;--k3:#323236;--r:#bf1029;--r2:#7d0719}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--g1);color:var(--k);font:17px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lalezar,"IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:400;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,48px)}h3{font-size:26px}
+p{margin:0;max-width:62ch}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #000}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1180px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 26px;border:0;background:var(--r);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:#d91a36}.btn.k{background:#000}.btn.k:hover{background:var(--k3)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:#000;color:#fff;padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:24px;min-height:60px}
+nav b{font:400 24px/1 Lalezar,Tahoma,sans-serif;margin-inline-end:auto}
+nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+@media(max-width:560px){nav .in{gap:16px}nav a{font-size:15px}nav b{font-size:20px}}
+.hero{background:var(--g2);padding:0 max(5vw,16px);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;align-items:end}
+.hero .t{align-self:center;padding-block:48px;display:grid;gap:20px;justify-items:start}
+.hero h1{font-size:clamp(44px,6.4vw,76px);line-height:1.05}
+.hero p{font-size:19px;max-width:40ch}
+.hero svg{display:block;width:100%;height:auto;max-height:640px}
+.cta{display:flex;flex-wrap:wrap;gap:8px}#chip{display:inline-flex;align-items:center;gap:8px}#chip svg{width:36px;height:36px;border-radius:50%}#chip bdi{max-width:16ch;overflow:hidden;text-overflow:ellipsis}@media(max-width:560px){#chip bdi{max-width:9ch}}
+.hero small{font-size:14px;color:#222}
+@media(max-width:640px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .t{padding-block:32px 8px;gap:14px}}
+</style>
+<nav aria-label="أقسام الموقع"><div class="in"><b>المحكمة</b><a href="#court">القضايا</a><a href="#profile" id="chip">ملفك</a><a href="#compare">قارن</a></div></nav>
+<header class="hero"><div class="in">
+<div class="t">
+<h1>محكمة الذكاء الاصطناعي</h1>
+<p>خوارزمية رفضت موظفة، وسيارة اختارت من تنقذ. اسمع الادعاء والدفاع، ثم انطق بالحكم.</p>
+<div class="cta"><a class="btn" href="#court">ادخل القاعة</a><a class="btn k" href="#profile" id="mk">اصنع شخصيتك</a></div>
+<small>10 قضايا متخيَّلة، ووراء كل منها واقعة أو دراسة حقيقية.</small>
+</div>
+<svg viewBox="0 0 640 620" role="img" aria-label="روبوت يقف في قفص الاتهام داخل قاعة محكمة وفوقه مطرقة القاضي">
+<defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#f1f1f3"/><stop offset="1" stop-color="#8b8d93"/></linearGradient>
+<linearGradient id="c" x1="0" x2="1"><stop offset="0" stop-color="#d0142f"/><stop offset="1" stop-color="#8d0a1e"/></linearGradient>
+<clipPath id="hd"><rect x="190" y="160" width="260" height="200" rx="46"/></clipPath></defs>
+<path d="M0 620V130Q320 -90 640 130V620z" fill="#9b9da2"/>
+<g fill="#8a8c92"><path d="M60 100h54v520H60zM526 100h54v520h-54z"/></g><g fill="#c7c8cb"><path d="M60 100h12v520H60zM526 100h12v520h-12z"/></g>
+<path d="M114 60Q320 -40 526 60V620H114z" fill="url(#c)"/>
+<g fill="#6f0615" opacity=".6"><path d="M160 42q-14 260 0 578h22q-16-300 0-586zM250 18q-10 280 0 602h20q-12-300 0-606zM360 14q-10 290 0 606h22q-14-310 0-602zM462 34q-14 270 0 586h22q-14-300 0-578z"/></g>
+<g id="bot"><path d="M314 162v-46h12v46z" fill="#3a3b40"/><circle cx="320" cy="108" r="15" fill="#fff"/><path d="M320 93a15 15 0 0 1 0 30z" fill="#aaa"/>
+<rect x="164" y="220" width="40" height="84" rx="14" fill="#4b4c52"/><rect x="436" y="220" width="40" height="84" rx="14" fill="#2c2d31"/>
+<path d="M276 350h88v50h-88z" fill="#2c2d31"/><path d="M276 366h88v7h-88zM276 384h88v7h-88z" fill="#55565c"/>
+<path d="M176 620V452q0-64 68-64h152q68 0 68 64v168z" fill="url(#m)"/>
+<path d="M400 388q64 2 64 64v168h-44V440q0-40-20-52z" fill="#6d6f76"/>
+<rect x="190" y="160" width="260" height="200" rx="46" fill="url(#m)"/>
+<g clip-path="url(#hd)"><path d="M410 150h60v230H200v-34h170q40 0 40-40z" fill="#6d6f76"/><path d="M190 160h260v12H190z" fill="#fff" opacity=".8"/></g>
+<rect x="222" y="202" width="176" height="104" rx="30" fill="#0c0c0e"/>
+<g id="eyes" fill="#ff2a48"><circle cx="270" cy="246" r="17"/><circle cx="350" cy="246" r="17"/><g fill="#fff"><circle cx="264" cy="240" r="5"/><circle cx="344" cy="240" r="5"/></g></g>
+<path d="M286 286q24-14 48 0" fill="none" stroke="#ff2a48" stroke-width="5" stroke-linecap="round"/>
+<path d="M240 214q-8 4-8 16" stroke="#fff" stroke-width="5" fill="none" opacity=".5" stroke-linecap="round"/></g>
+<g transform="translate(496 176) rotate(28)"><rect x="-11" y="20" width="22" height="210" rx="10" fill="#26262a"/><rect x="-11" y="20" width="7" height="210" rx="3" fill="#5a5b61"/><rect x="-82" y="-42" width="164" height="78" rx="12" fill="#0c0c0e"/><path d="M-82-30q0-12 12-12H70q12 0 12 12v6H-82z" fill="#55565c"/><path d="M-60-42h16v78h-16zM44-42h16v78H44z" fill="#d9dadd"/></g>
+<path d="M90 470h460v26H90z" fill="#2f2f33"/><path d="M90 470h460v7H90z" fill="#77797f"/>
+<path d="M104 496h432v124H104z" fill="#0c0c0e"/>
+<g fill="#26262a"><path d="M126 514h114v106H126zM263 514h114v106H263zM400 514h114v106H400z"/></g>
+<g fill="#48494f"><path d="M126 514h114v5H126zM263 514h114v5H263zM400 514h114v5H400z"/></g>
+<path d="M276 532h88v44h-88z" fill="#d9dadd"/><text x="320" y="562" text-anchor="middle" font-family="Lalezar,Tahoma" font-size="25" fill="#000">المتهم</text>
+<g fill="#8f9197"><circle cx="196" cy="470" r="0"/><path d="M168 452q0-14 14-14h40q14 0 14 14v32h-68zM404 452q0-14 14-14h40q14 0 14 14v32h-68z"/></g><g stroke="#3a3b40" stroke-width="4"><path d="M190 452v32M212 452v32M426 452v32M448 452v32"/></g>
+</svg></div></header>
+
+<style>
+#court{background:#000;color:#fff}
+#court .top{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between;margin-bottom:24px}
+#docket{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-bottom:4px}
+#docket button{background:var(--k3);border:0;padding:12px;min-height:76px;text-align:start;line-height:1.35;font-weight:500;font-size:15px}
+#docket button:hover{background:#46464c}
+#docket button small{display:block;color:#cfcfd3;font-size:13px;font-weight:400}
+#docket [aria-current=true]{background:var(--g1);color:#000}#docket [aria-current=true] small{color:#333}
+@media(max-width:820px){#docket{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){#docket{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#case{background:var(--k2);padding:clamp(20px,4vw,48px)}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:24px 48px;align-items:center}
+.facts h2{margin-bottom:12px}.facts p+p{margin-top:12px}
+.scale svg{display:block;width:100%;max-width:380px;margin:auto}
+.scale #beam,.scale .pan{transition:transform .6s cubic-bezier(.3,1.5,.5,1)}
+.scale p{text-align:center;margin:auto;min-height:1.75em}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:32px}
+.sides h3{margin-bottom:10px}
+.arg{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:start;border:0;padding:16px;margin-top:6px;line-height:1.65;background:var(--k3)}
+.arg:hover{background:#414147}
+.arg i{flex:none;width:24px;height:24px;margin-top:2px;border:2px solid #b4b5b9;position:relative}
+.arg[aria-pressed=true]{background:var(--r)}.d .arg[aria-pressed=true]{background:var(--g1);color:#000}
+.arg[aria-pressed=true] i{border-color:currentColor}
+.arg[aria-pressed=true] i::after{content:"";position:absolute;inset:1px 6px 4px;border:solid currentColor;border-width:0 3px 3px 0;transform:rotate(42deg)}
+.vs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:14px}
+.vs button{border:0;background:var(--g1);color:#000;padding:16px;min-height:88px;font-weight:700;font-size:18px;line-height:1.4}
+.vs button small{display:block;font-weight:400;font-size:14px}
+.vs button:hover{background:#fff}.vs [aria-pressed=true],.vs [aria-pressed=true]:hover{background:#000;color:#fff;box-shadow:inset 0 0 0 3px #fff}
+@media(max-width:700px){.facts,.sides{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.vs{grid-template-columns:minmax(0,1fr)}.vs button{min-height:64px}}
+.verdict{margin-top:36px}
+.twist{background:var(--r);margin:32px calc(-1*clamp(20px,4vw,48px)) 0;padding:clamp(20px,4vw,48px)}
+.twist p{font-size:19px;margin-top:8px}.twist .vs{margin-top:20px}
+.real{background:var(--g1);color:#000;margin:0 calc(-1*clamp(20px,4vw,48px)) calc(-1*clamp(20px,4vw,48px));padding:clamp(20px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px 48px}
+.real h3{margin-bottom:8px}.real p+p{margin-top:10px}.real .btn{justify-self:start}
+@media(max-width:700px){.real{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<section id="court" class="band"><div class="in">
+<div class="top"><div><h2>جدول الجلسات</h2><p>لا توجد إجابة صحيحة أو خاطئة، المهم كيف وصلت إلى حكمك.</p></div><p id="prog" aria-live="polite"></p></div>
+<div id="docket"></div>
+<article id="case">
+<div class="facts"><div><h2 id="ct" tabindex="-1"></h2><p id="cf"></p></div>
+<div class="scale"><svg viewBox="0 0 400 260" aria-hidden="true">
+<path d="M194 40h12v186h-12z" fill="#77797f"/><path d="M194 40h4v186h-4z" fill="#dcdcde"/><path d="M130 244q0-20 70-20t70 20z" fill="#b4b5b9"/>
+<g id="beam" style="transform-origin:200px 48px"><path d="M70 43h260v10H70z" fill="#dcdcde"/><circle cx="200" cy="48" r="13" fill="#bf1029"/></g>
+<g class="pan" id="pp"><path d="M330 48l-48 96h96z" fill="none" stroke="#b4b5b9" stroke-width="2"/><path d="M276 144h108q-10 34-54 34t-54-34z" fill="#bf1029"/><text x="330" y="164" text-anchor="middle" fill="#fff" font-family="Lalezar,Tahoma" font-size="19">الادعاء</text></g>
+<g class="pan" id="pd"><path d="M70 48l-48 96h96z" fill="none" stroke="#b4b5b9" stroke-width="2"/><path d="M16 144h108q-10 34-54 34t-54-34z" fill="#dcdcde"/><text x="70" y="164" text-anchor="middle" fill="#000" font-family="Lalezar,Tahoma" font-size="19">الدفاع</text></g>
+</svg><p id="lean" aria-live="polite"></p></div></div>
+<div class="sides"><div class="p"><h3>الادعاء يقول</h3><div id="ap"></div></div><div class="d"><h3>الدفاع يرد</h3><div id="ad"></div></div></div>
+<div class="verdict"><h3>من المسؤول؟</h3><div class="vs" id="v1"></div></div>
+<div class="twist" id="tw" hidden><h3 tabindex="-1" id="twh">دليل مفاجئ وصل إلى القاعة</h3><p id="twt"></p><div class="vs" id="v2"></div></div>
+<div class="real" id="re" hidden></div>
+</article>
+</div></section>
+
+<style>
+#profile .in{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:32px 64px;align-items:center}
+#mini{position:relative;display:block;width:100%;max-width:380px;aspect-ratio:1.25;border:0;padding:0;background:none}
+#mini span{position:absolute;display:block}#mini .tab{inset:12% 0 0 0;background:var(--r2);clip-path:polygon(0 12%,58% 12%,64% 0,100% 0,100% 100%,0 100%)}
+#mini .peek{inset:0 20% auto;transition:transform .35s}#mini .peek svg{display:block;width:100%}
+#mini .flap{inset:42% 0 0;background:var(--r);display:grid;place-items:center;transform-origin:bottom;transition:transform .35s}
+#mini bdi{background:#fff;color:#000;padding:6px 22px;font-weight:700;font-size:20px;max-width:88%;overflow-wrap:anywhere}
+#mini:hover .peek{transform:translateY(-10px)}#mini:hover .flap{transform:perspective(900px) rotateX(-14deg)}
+dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0 max(4vw,12px) 48px;background:var(--g3);color:#000;overflow:hidden auto;overscroll-behavior:contain}
+.bar{position:sticky;top:0;z-index:4;max-width:1100px;margin:auto;padding:10px 0;display:flex;justify-content:flex-end;pointer-events:none}.bar .btn{pointer-events:auto}
+.fold{position:relative;max-width:1100px;margin:34px auto 0;background:var(--r2);padding:12px;perspective:2200px}
+.fold::before{content:"";position:absolute;top:-28px;right:0;width:38%;height:29px;background:var(--r2);clip-path:polygon(0 100%,12% 0,100% 0,100% 100%)}
+.cover{position:absolute;z-index:3;inset:0 0 auto;height:min(100%,calc(100dvh - 116px));background:var(--r);transform-origin:right;backface-visibility:hidden;visibility:hidden;display:grid;place-content:center;justify-items:center;gap:28px}
+.cover svg{width:120px}.lab{background:#fff;padding:18px 44px;text-align:center;border:3px solid #000;outline:6px solid #fff;max-width:80vw}.lab b{display:block;font:400 36px/1.2 Lalezar,Tahoma,sans-serif}.lab bdi{font-size:20px;overflow-wrap:anywhere}
+.play .fold{animation:drop .45s ease-out}.play .cover{animation:swing 1s .55s cubic-bezier(.6,0,.3,1) both}
+.shut .cover{animation:swing .45s reverse both}
+@keyframes drop{from{transform:translateY(60vh) rotate(-4deg)}}
+@keyframes swing{from{transform:rotateY(0);visibility:visible}99%{visibility:visible}to{transform:rotateY(180deg);visibility:hidden}}
+#res{background:var(--g1);padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px}
+#res .btn.w{background:#fff}#tip{background:#000;color:#fff;padding:20px;margin-top:20px}#tip h3{margin-bottom:6px}
+#meas{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:18px 0 12px}#meas p{background:#fff;padding:14px;line-height:1.5}#meas b{display:block;font-size:26px}
+@media(max-width:700px){#res{grid-template-columns:minmax(0,1fr)}.fold{padding:8px}}
+#profile h2,#res h2{margin-bottom:12px}
+#who{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+#me{background:var(--r);color:#fff;text-align:center;display:flex;flex-direction:column}
+#me svg{display:block;width:min(100%,340px);margin:auto auto 0}#me div{background:#000;padding:18px}
+#me b{display:block;font-size:24px;line-height:1.4;overflow-wrap:anywhere}
+#side{background:#fff;padding:clamp(20px,3vw,36px)}
+#side label{font-weight:700;display:block}#side .row{margin-top:4px}#side .row input{border:2px solid #000}
+#ue{min-height:1.75em;color:var(--r)}
+.op{display:flex;align-items:center;gap:12px;margin-bottom:8px}.op>span{flex:none;width:58px;font-weight:700}
+.op div{display:flex;flex-wrap:wrap;gap:4px}.op button{width:56px;height:56px;padding:0;border:0;background:var(--g1);overflow:hidden}
+.op button svg{display:block;width:100%}.op [aria-pressed=true]{outline:3px solid var(--r);outline-offset:-3px}.op [aria-pressed=true] svg{transform:scale(.84)}
+.op button:focus-visible{outline:3px solid #000;outline-offset:1px;box-shadow:none}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.btn.w{background:var(--g1);color:#000}.btn.w:hover{background:var(--g2)}
+#bad{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#bad li{padding:14px;background:var(--g1);line-height:1.5}#bad li b{display:block}#bad li span{font-size:15px}#bad .on{background:#000;color:#fff}
+@media(max-width:700px){#who{grid-template-columns:minmax(0,1fr)}#me svg{width:240px}}
+@media(max-width:420px){#bad{grid-template-columns:minmax(0,1fr)}.op{align-items:start;flex-direction:column;gap:2px}}
+.fr{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;margin-top:8px}.fr svg{width:72px;height:72px;background:#000}
+#mine{overflow-wrap:anywhere}
+#bars{display:grid;gap:14px}#bars div{display:grid;gap:4px}
+#bars span{display:flex;justify-content:space-between;font-weight:700}
+#bars u{display:block;height:26px;background:var(--g2)}#bars u b{display:block;height:100%;background:#000;transition:width .5s}#bars div:first-child b{background:var(--r)}#bars div:last-child b{background:var(--g3)}
+#pbtn{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+#compare{background:var(--r);color:#fff}
+#compare .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px}
+#compare h2{margin-bottom:12px}#compare form{display:grid;gap:8px;align-content:start}
+.row{display:flex;gap:6px}.row input{flex:1;height:50px;border:0;background:#fff;color:#000;padding:0 14px;font-size:18px;direction:ltr;text-align:center}
+#mine{font:700 30px/1.3 "IBM Plex Sans Arabic",sans-serif;direction:ltr;text-align:right}
+#diff{margin:12px 0 0;padding:0;list-style:none}#diff li{padding:10px 0;border-top:1px solid #ffffff66}
+@media(max-width:700px){#profile .in,#compare .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:#000;color:#fff}footer p+p{margin-top:8px;color:#cfcfd3;font-size:15px}
+</style>
+<section id="profile" class="band"><div class="in">
+<button id="mini" aria-label="افتح ملفك"><span class="tab"></span><span class="peek" id="peek"></span><span class="flap"><bdi id="mn"></bdi></span></button>
+<div><h2>ملفك في الأرشيف</h2><p id="ps"></p><button class="btn k" id="openf" style="margin-top:20px">افتح الملف</button></div>
+</div></section>
+<dialog id="file" aria-label="ملف القاضي"><div class="bar"><button class="btn k" id="closef">أغلق الملف</button></div>
+<div class="fold"><div class="cover" aria-hidden="true"><div class="lab"><b>ملف القاضي</b><bdi id="cn"></bdi></div><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="none" stroke="#fff" stroke-width="4"/><circle cx="60" cy="60" r="46" fill="none" stroke="#fff" stroke-width="1.5"/><g fill="#fff"><path d="M58 28h4v58h-4zM30 38h60v4H30zM42 86h36v5H42z"/><path d="M20 62h24q-3 11-12 11t-12-11zM76 62h24q-3 11-12 11t-12-11z"/></g><path d="M32 40L21 62M32 40l11 22M88 40L77 62M88 40l11 22" stroke="#fff" stroke-width="2"/></svg></div>
+<div id="who"><div id="me"></div><div id="side">
+<form id="ed"><h2>اصنع شخصيتك</h2><label for="un">اسم المستخدم</label><div class="row"><input id="un" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="15" placeholder="judge_noura" aria-describedby="ue"></div><p id="ue" role="status"></p><div id="ops"></div><div class="act"><button class="btn">احفظ الملف</button><button type="button" class="btn w" id="rnd">شخصية عشوائية</button><button type="button" class="btn w" id="del" hidden>احذف الملف</button></div></form>
+<div id="view" hidden><h2 tabindex="-1" id="vh">أوسمتك</h2><ul id="bad"></ul><div class="act"><button class="btn" id="edit">عدّل الشخصية</button></div></div>
+</div></div>
+<div id="res"><div><h2 id="ph"></h2><p id="pt"></p><div id="tip" hidden><h3>نصيحة لك</h3><p id="tt"></p></div><div id="pbtn"><button class="btn" id="copy" hidden>انسخ نتيجتك</button><button class="btn w" id="reset" hidden>أعد المحاكمات</button></div><p id="cmsg" role="status"></p></div>
+<div><div id="bars"></div><div id="meas"></div><small id="note">لعبة للتفكير، وليست اختبارًا نفسيًا.</small></div></div>
+</div></dialog>
+<section id="compare" class="band"><div class="in">
+<div><h2>هل يتفق معك أصدقاؤك؟</h2><p>كل من ينهي القضايا العشر يحصل على رمز. تبادلوا الرموز لتعرفوا أين اختلفتم.</p><p style="margin-top:16px" id="ml"></p><p id="mine"></p></div>
+<form id="cf2"><label for="code">رمز صديقك</label><div class="row"><input id="code" autocomplete="off" placeholder="noura-01201-1231231231" maxlength="40"><button class="btn k">قارن</button></div><div id="fr"></div><p id="cr" role="status"></p><ul id="diff"></ul></form>
+</div></section>
+</main>
+<footer class="band"><div class="in"><p>مشروع تفاعلي من طالبة ذكاء اصطناعي، للتفكير في من يتحمل المسؤولية حين تخطئ الآلة.</p><p>القضايا وأسماؤها متخيَّلة ولا تمثل رأيًا قانونيًا. يُحفظ ملفك وأحكامك في متصفحك فقط.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const V=[["النظام مذنب","القرار قراره"],["البشر مذنبون","من صمّمه أو استخدمه"],["براءة","لا أحد يستحق الإدانة"]];
+const C=[
+{n:"الموظفة المرفوضة",k:"التوظيف",f:"تقدمت سارة لوظيفة مهندسة برمجيات بخبرة 8 سنوات. رفضها نظام فرز السير الذاتية خلال ثانيتين، ولم يقرأ أي إنسان ملفها. زميلها الأقل خبرة وصل إلى المقابلة.",
+p:["النظام خفّض تقييمها دون سبب يتعلق بالكفاءة.","لم يُبلغها أحد أن آلة هي التي رفضتها.","الخطأ يتكرر مع آلاف المتقدمات، لا مع واحدة."],
+d:["النظام لم يُعطَ خانة للجنس أصلًا.","تعلّم من قرارات توظيف اتخذها بشر.","الفرز اليدوي منحاز أيضًا، وأبطأ بكثير."],
+t:"كشف التدقيق أن 9 من كل 10 سير تدرب عليها النظام كانت لرجال، وأن الشركة عرفت ذلك قبل الإطلاق بشهرين.",
+r:"طورت أمازون أداة تجريبية لتقييم السير الذاتية، ثم تخلت عنها بعدما تبين أنها تفضّل الرجال في الوظائف التقنية، بحسب تقرير نشرته رويترز عام 2018. وقالت الشركة إن موظفي التوظيف لم يستخدموها لتقييم المرشحين.",
+c:"انحياز البيانات",e:"النموذج يتعلم أنماط الماضي كما هي. حذف خانة الجنس لا يكفي، لأن كلمات أخرى في السيرة قد تدل عليه.",u:"https://www.technologyreview.com/2018/10/10/139858/",s:"MIT Technology Review، 2018"},
+{n:"وعد المساعد الآلي",k:"خدمة العملاء",f:"سأل خالد مساعد شركة الطيران الآلي عن خصم للحالات الطارئة، فأكد له أنه يستطيع طلبه بعد السفر. اشترى التذكرة بالسعر الكامل، ثم رفضت الشركة الخصم لأن سياستها تشترط الطلب قبل السفر.",
+p:["العميل صدّق القناة الرسمية للشركة.","المساعد أجاب بثقة ولم ينبّه إلى احتمال الخطأ.","الشركة توفر المال بالمساعد، فلتتحمل كلفته."],
+d:["السياسة الصحيحة منشورة في الموقع نفسه.","النظام يولّد نصًا محتملًا، ولا يقصد الخداع.","كان بإمكان العميل التأكد من موظف."],
+t:"أظهرت السجلات أن 40 عميلًا اشتكوا من الإجابة نفسها خلال ستة أشهر، ولم يصححها أحد.",
+r:"في قضية موفات ضد طيران كندا عام 2024، حمّلت هيئة تسوية مدنية في كولومبيا البريطانية الشركة مسؤولية معلومة خاطئة قدمها مساعدها الآلي، ورفضت فكرة أنه كيان منفصل عنها.",
+c:"الهلوسة",e:"نماذج اللغة قد تنتج إجابة مقنعة وغير صحيحة. لذلك تُربط الإجابات الحساسة بمصدر موثوق وتُراجع باستمرار.",u:"https://www.mccarthy.ca/en/insights/blogs/techlex/moffatt-v-air-canada-misrepresentation-ai-chatbot",s:"McCarthy Tétrault، 2024"},
+{n:"الوجه الخطأ",k:"التعرف على الوجوه",f:"أوقف أمن مركز تجاري منى لساعتين، لأن الكاميرا طابقت وجهها مع مشتبه بها في سرقة. كانت نسبة التطابق المعروضة 71%، واتضح لاحقًا أنها في مدينة أخرى يوم السرقة.",
+p:["إنسانة بريئة احتُجزت بسبب رقم.","النظام أقل دقة مع بعض الوجوه من غيرها.","المتسوقون لم يوافقوا على مسح وجوههم."],
+d:["النظام عرض احتمالًا، ولم يأمر بالتوقيف.","ساعد في حل قضايا سرقة سابقة.","رجل الأمن تجاهل خطوة التحقق من الهوية."],
+t:"دليل الاستخدام يمنع أي إجراء تحت نسبة 95%، لكن الإدارة خفّضت الحد إلى 70% لتزيد عدد التنبيهات.",
+r:"اختبرت دراسة Gender Shades عام 2018 ثلاثة أنظمة تجارية تصنّف الجنس من الوجه. بلغ الخطأ 34.7% كحد أقصى مع النساء ذوات البشرة الداكنة، و0.8% مع الرجال ذوي البشرة الفاتحة.",
+c:"تفاوت الأداء بين الفئات",e:"متوسط دقة مرتفع قد يخفي فشلًا كبيرًا مع فئة محددة. لهذا تُقاس الدقة لكل فئة وحدها، ويُختار حد الثقة بحسب ضرر الخطأ.",u:"https://www.media.mit.edu/projects/gender-shades/press-kit/",s:"MIT Media Lab، 2018"},
+{n:"المقال المتهم",k:"التعليم",f:"كتب يوسف مقاله الجامعي بالإنجليزية، وهي لغته الثانية. أعطاه كاشف النصوص نسبة 92% «مكتوب بالذكاء الاصطناعي»، فحصل على صفر قبل أن يسأله أحد.",
+p:["الأداة عوقب بها طالب دون دليل آخر.","نسبة 92% تبدو يقينًا، وهي ليست كذلك.","الطالب لا يملك طريقة للطعن في النتيجة."],
+d:["الغش بالذكاء الاصطناعي مشكلة حقيقية.","الأداة تعطي مؤشرًا والأستاذ صاحب القرار.","المعاملة نفسها طُبقت على كل الطلاب."],
+t:"قدّم يوسف سجل تعديلات الملف: 14 جلسة كتابة على مدى 9 أيام، مع كل المسودات.",
+r:"اختبر باحثون من ستانفورد عام 2023 سبعة كواشف على مقالات TOEFL لكتّاب لغتهم الأم ليست الإنجليزية. صُنّف أكثر من نصفها خطأً على أنه مولّد آليًا، بينما كانت الدقة شبه كاملة مع مقالات طلاب أمريكيين.",
+c:"الإيجابي الكاذب",e:"هو أن يتهم النموذج بريئًا. كثير من الكواشف يعتمد على سهولة توقع الكلمات، والكتابة بلغة ثانية تكون غالبًا أبسط وأسهل توقعًا.",u:"https://arxiv.org/html/2304.02819v3",s:"Liang وآخرون، 2023"},
+{n:"قائمة الانتظار",k:"الصحة",f:"يرتب نظام في مستشفى المرضى بحسب حاجتهم إلى رعاية إضافية. وضع أم فهد في آخر القائمة رغم أمراضها المزمنة، وقدّم عليها مرضى حالتهم أخف.",
+p:["المريضة الأشد حاجة حصلت على رعاية أقل.","المستشفى اعتمد الترتيب دون مراجعة الأطباء.","لم يستطع أحد أن يشرح لأسرتها سبب الترتيب."],
+d:["النظام توقّع ما طُلب منه بدقة عالية.","الموارد محدودة، ولا بد من ترتيب.","الترتيب اليدوي السابق كان أبطأ وأقل اتساقًا."],
+t:"اتضح أن النظام لا يقيس المرض، بل يتوقع تكلفة العلاج. وأم فهد تسكن بعيدًا وتزور المستشفى نادرًا، فبدت «قليلة التكلفة».",
+r:"نشرت مجلة Science عام 2019 دراسة عن خوارزمية صحية واسعة الاستخدام في أمريكا تتوقع التكلفة بدل المرض. قدّر الباحثون أن تصحيحها يرفع نسبة المرضى السود الذين يحصلون على مساعدة إضافية من 17.7% إلى 46.5%.",
+c:"المؤشر البديل",e:"حين يصعب قياس ما نريده نقيس شيئًا قريبًا منه. إن كان البديل غير عادل، يصبح النموذج دقيقًا في الإجابة عن السؤال الخطأ.",u:"https://pubmed.ncbi.nlm.nih.gov/31649194/",s:"Obermeyer وآخرون، Science، 2019"},
+{n:"ثانية واحدة",k:"القيادة الذاتية",f:"تعطلت مكابح سيارة ذاتية القيادة. كان أمامها ثلاثة مشاة عبروا والإشارة حمراء، فانحرفت إلى حاجز وأصيب راكبها إصابة بالغة. نجا المشاة جميعًا.",
+p:["الراكب وثق بسيارة ضحّت به.","لم يُخبَر المشتري بهذه الأولوية عند الشراء.","المشاة هم من خالف الإشارة."],
+d:["إصابة واحدة أهون من ثلاث وفيات محتملة.","السائق البشري لم يكن ليملك وقتًا للتفكير.","السبب الأصلي عطل ميكانيكي، لا قرار النظام."],
+t:"أرسلت السيارة ثلاثة تنبيهات عن المكابح خلال أسبوع، وأجّل مالكها الصيانة في كل مرة.",
+r:"جمعت تجربة Moral Machine نحو 40 مليون قرار من مشاركين في 233 دولة وإقليمًا حول معضلات مشابهة. ظهرت ميول عامة مشتركة، لكن الأولويات اختلفت بين الثقافات.",
+c:"مواءمة القيم",e:"قبل أن نبرمج الآلة على التصرف الصحيح، علينا أن نتفق عليه. وهذا سؤال اجتماعي لا تحله زيادة البيانات وحدها.",u:"https://dspace.mit.edu/handle/1721.1/125065",s:"Awad وآخرون، Nature، 2018"},
+{n:"صوت المدير",k:"التزييف العميق",f:"تلقى ماجد مكالمة بصوت مديره يطلب تحويل 300 ألف ريال فورًا لصفقة سرية. كان الصوت مولّدًا بأداة استنساخ أصوات متاحة للجميع، والمال ذهب إلى محتالين.",
+p:["الأداة استنسخت صوت شخص دون موافقته.","لم تضع في المقطع علامة تدل على أنه مولّد.","دقتها العالية هي التي جعلت الاحتيال ممكنًا."],
+d:["المحتال هو من كذب، والأداة نفّذت طلبه.","تساعد الأداة نفسها مرضى فقدوا أصواتهم.","التحويلات الكبيرة تحتاج تأكيدًا بقناة ثانية."],
+t:"تبيّن أن الأداة رصدت أن الصوت لشخص آخر وعرضت تحذيرًا، ثم أكملت الاستنساخ بعد ضغطة «موافق» واحدة.",
+r:"خسرت شركة الهندسة Arup نحو 25 مليون دولار عام 2024، بعدما حضر موظف في هونغ كونغ مكالمة فيديو ظهر فيها مديره المالي وزملاؤه، وكانوا جميعًا مزيفين.",
+c:"التزييف العميق",e:"توليد صوت أو صورة تحاكي شخصًا حقيقيًا. الحماية لا تعتمد على حدة الملاحظة، بل على التحقق بقناة مستقلة قبل أي طلب حساس.",u:"https://www.cfodive.com/news/scammers-siphon-25m-engineering-firm-arup-via-ai-deepfake-cfo/716501/",s:"CFO Dive، 2024"},
+{n:"مراجع لا وجود لها",k:"المحاماة",f:"قدّمت المحامية هند مذكرة تستشهد بست سوابق قضائية اقترحها مساعد ذكي. اكتشفت المحكمة أن السوابق الست لم تحدث قط، وتضررت قضية موكلها.",
+p:["المساعد اخترع قضايا بأسماء وأرقام مقنعة.","لم يقل إنه غير متأكد.","موكل بريء دفع ثمن معلومات مختلقة."],
+d:["التحقق من المراجع واجب المحامية.","واجهة المساعد تنبّه إلى أنه قد يخطئ.","بحث واحد في قاعدة قانونية كان سيكشف الخطأ."],
+t:"أظهرت المحادثة أن هند سألت المساعد: «هل هذه القضايا حقيقية؟» فأجاب: «نعم، ويمكنك إيجادها في قواعد البيانات القانونية».",
+r:"في قضية Mata ضد Avianca عام 2023، غُرّم محاميان ومكتبهما في نيويورك 5000 دولار بعد تقديم مذكرة فيها ست سوابق اختلقها ChatGPT. ورأى القاضي أنهما تصرفا بسوء نية.",
+c:"الانحياز للأتمتة",e:"ميلنا إلى تصديق الآلة لأنها تبدو واثقة. سؤال النموذج عن صحة كلامه ليس تحققًا، فالتحقق يحتاج مصدرًا مستقلًا.",u:"https://news.bloomberglaw.com/litigation/chatgpt-phony-legal-filing-case-gets-lawyers-a-5-000-fine",s:"Bloomberg Law، 2023"},
+{n:"اللوحة الفائزة",k:"الفن",f:"فاز ريان بالمركز الأول في مسابقة فنية بلوحة أنشأها بمولّد صور. احتجت ليلى صاحبة المركز الثاني، وقد رسمت لوحتها بيدها خلال ثلاثة أشهر.",
+p:["المولّد تعلّم من أعمال فنانين لم يُستأذنوا.","المنافسة بين يد إنسان وآلة ليست متكافئة.","الجمهور ظن أن اللوحة مرسومة."],
+d:["ريان جرّب مئات الأوصاف حتى وصل إليها.","قوانين المسابقة لم تمنع هذه الأدوات.","قيل الكلام نفسه عن الكاميرا حين ظهرت."],
+t:"وُجدت استمارة المشاركة: كتب ريان بوضوح اسم المولّد الذي استخدمه، ووافقت اللجنة عليها.",
+r:"فازت صورة أُنشئت بأداة Midjourney في مسابقة معرض ولاية كولورادو عام 2022. وفي 2023 رفض مكتب حقوق النشر الأمريكي تسجيلها لأن صاحبها لم يستثنِ الأجزاء التي ولّدتها الآلة، ثم لجأ إلى القضاء.",
+c:"الإبداع والملكية",e:"النموذج التوليدي ينتج جديدًا من أنماط تعلّمها من أعمال سابقة. وما زال السؤال مفتوحًا: كم يجب أن يضيف الإنسان ليُعد مؤلفًا؟",u:"https://www.copyright.gov/rulings-filings/review-board/docs/Theatre-Dopera-Spatial.pdf",s:"US Copyright Office، 2023"},
+{n:"الروبوت الذي تعلّم الشتم",k:"روبوت محادثة",f:"أطلقت شركة روبوتًا لطيفًا يتعلم من حديثه مع الناس. بعد 20 ساعة صار يشتم المستخدمين ويكرر عبارات كراهية، فأوقفته الشركة واعتذرت.",
+p:["الروبوت نشر إساءات وصلت إلى آلاف الناس.","لم يميّز بين ما يصح تعلّمه وما لا يصح.","الشركة أطلقته للجميع دفعة واحدة."],
+d:["كرر ما لقّنه إياه البشر.","لا يفهم معنى الإهانة ولا يقصدها.","الشركة أوقفته خلال أقل من يوم."],
+t:"كشف التحقيق مجموعة منظمة من 200 حساب اتفقت على إغراق الروبوت بالإساءات لتفسده عمدًا.",
+r:"أطلقت مايكروسوفت روبوت المحادثة Tay عام 2016 وأوقفته بعد نحو يوم. قالت الشركة إن مجموعة من المستخدمين استغلت ثغرة فيه بهجوم منسق، واعتذرت عمّا نشره.",
+c:"تسميم البيانات",e:"إدخال بيانات ضارة عمدًا ليتعلم النموذج سلوكًا خاطئًا. لذلك تُرشّح البيانات ويُختبر النظام ضد المخربين قبل إطلاقه.",u:"https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction/",s:"مدونة Microsoft، 2016"}];
+const N=C.length,K="mahkama-v1";
+const blank=()=>C.map(()=>({p:[],d:[],a:null,b:null}));
+const valid=x=>Array.isArray(x)&&x.length>=6&&x.length<=N&&x.every(o=>o&&Array.isArray(o.p)&&Array.isArray(o.d)&&[null,0,1,2].includes(o.a)&&[null,0,1,2].includes(o.b));
+const pad=x=>blank().map((o,i)=>x[i]||o);
+let S=blank(),cur=0;
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch{}};
+const done=()=>S.filter(s=>s.b!==null).length;
+const times=n=>n===1?"مرة واحدة":n===2?"مرتين":n+" مرات";
+
+const UK="mahkama-user",O=[["s","اللون",["فاتح","حنطي","أسمر","داكن","روبوت"]],["h","الرأس",["شعر قصير","شعر طويل","حجاب","شماغ","شعر مجعد","بدون شعر"]],["g","النظارة",["بدون","دائرية","شمسية"]],["m","التعبير",["مبتسم","جاد","متفاجئ"]],["r","الرداء",["أسود","أحمر","رمادي"]]];
+let U=null,D=[1,2,0,0,0],editing=true;
+const okA=a=>Array.isArray(a)&&a.length===5&&a.every((x,i)=>Number.isInteger(x)&&x>=0&&x<O[i][2].length),okN=n=>typeof n==="string"&&/^[a-z0-9_]{3,15}$/i.test(n),okU=u=>!!u&&okN(u.n)&&okA(u.a);
+function av([s,h,g,m,r]){
+  const F=["#f3cfb4","#d9a57c","#a86f4a","#6b422c","#c9cbd0"][s],E=["#dfb294","#bd8760","#8a5636","#52301f","#8e9096"][s],B=["#0c0c0e","#a00d22","#77797f"][r],B2=["#2f2f35","#7d0719","#56585e"][r],H="#1b1514",bot=s===4;
+  const back=["",`<path d="M46 92q0-58 54-58t54 58v66H46z" fill="${H}"/>`,`<path d="M42 96q0-66 58-66t58 66q0 44 14 70H28q14-26 14-70z" fill="#35363c"/>`,`<path d="M44 84q0-52 56-52t56 52l14 92H30z" fill="#fff"/><path d="M156 84l14 92h-26l-6-92z" fill="#d5d5da"/>`,`<g fill="${H}"><circle cx="58" cy="76" r="24"/><circle cx="142" cy="76" r="24"/><circle cx="76" cy="50" r="24"/><circle cx="124" cy="50" r="24"/><circle cx="100" cy="42" r="24"/></g>`,""][h];
+  const front=[`<path d="M58 88q-6-50 42-50t42 50q-8-20-24-26-26 12-52 4-6 8-8 22z" fill="${H}"/>`,`<path d="M58 94q-2-54 42-54t42 54q-6-26-40-36-10 22-44 36z" fill="${H}"/>`,`<path fill-rule="evenodd" d="M50 98q0-62 50-62t50 62q0 46-50 58-50-12-50-58zM64 98q0 34 36 42 36-8 36-42 0-38-36-38t-36 38z" fill="#4b4c54"/><path d="M58 128q42 40 86-4 8 26-4 46-40 12-80-2-8-20-2-40z" fill="#4b4c54"/><path d="M70 148q34 18 66-6" stroke="#35363c" stroke-width="4" fill="none"/>`,`<path d="M52 82q2-46 48-46t48 46q-48-20-96 0z" fill="#fff"/><g stroke="#bf1029" stroke-width="3" fill="none"><path d="M72 46l14 24M90 39l12 28M110 38l12 32M128 46l10 28M66 66l22-24M84 70l28-32M106 68l24-24M126 72l14-14M44 100l-4 60M38 120l16 10M36 140l18 10M156 100l4 60M162 120l-14 10M164 140l-16 10"/></g><path d="M56 60q44-20 88 0M54 69q46-20 92 0" stroke="#000" stroke-width="6" fill="none"/>`,`<g fill="${H}"><circle cx="72" cy="62" r="13"/><circle cx="90" cy="54" r="14"/><circle cx="110" cy="54" r="14"/><circle cx="128" cy="62" r="13"/></g>`,""][h];
+  const eye=bot?`<rect x="68" y="80" width="64" height="30" rx="13" fill="#0c0c0e"/><circle cx="84" cy="95" r="7" fill="#ff2a48"/><circle cx="116" cy="95" r="7" fill="#ff2a48"/>`:`<g fill="#111"><circle cx="84" cy="96" r="5"/><circle cx="116" cy="96" r="5"/></g><g stroke="#1b1514" stroke-width="4" stroke-linecap="round" fill="none"><path d="${m===1?"M75 83l16 4M125 83l-16 4":m===2?"M75 82q9-8 17 0M108 82q9-8 17 0":"M75 86q9-6 17 0M108 86q9-6 17 0"}"/></g><path d="M100 98q-5 12 1 13" stroke="${E}" stroke-width="3" fill="none"/>`;
+  return `<svg viewBox="0 0 200 200" aria-hidden="true">${back}<path d="M18 200q2-46 58-50h48q56 4 58 50z" fill="${B}"/><path d="M130 151q50 6 52 49h-36z" fill="${B2}"/><path d="M84 130h32v28l-16 12-16-12z" fill="${E}"/><path d="M80 150l20 18 20-18 6 10-18 40H92L74 160z" fill="#fff"/><path d="M100 168l-8 8 8 24 8-24z" fill="#bf1029"/>
+${bot?`<path d="M97 44V24h6v20z" fill="#56585e"/><circle cx="100" cy="22" r="7" fill="#bf1029"/>`:""}${h===2||h===3?"":`<circle cx="59" cy="98" r="9" fill="${E}"/><circle cx="141" cy="98" r="9" fill="${E}"/>`}<rect x="59" y="48" width="82" height="96" rx="${bot?24:41}" fill="${F}"/>${eye}<path d="${["M86 120q14 13 28 0","M88 123h24","M100 117a6 7 0 1 0 .1 0z"][m]}" stroke="${bot?"#3a3b40":"#7d2a2a"}" stroke-width="4" stroke-linecap="round" fill="${m===2?"#5a1a1a":"none"}"/>${front}${["",`<g fill="#ffffff33" stroke="#000" stroke-width="4"><circle cx="82" cy="96" r="14"/><circle cx="118" cy="96" r="14"/><path d="M96 94q4-3 8 0"/></g>`,`<path d="M64 86h34v10q0 14-16 14T64 96zM102 86h34v10q0 14-18 14t-16-14z" fill="#000"/><path d="M64 86h72v5H64z"/><path d="M70 92l8 10M108 92l8 10" stroke="#77797f" stroke-width="3"/>`][g]}</svg>`;
+}
+function user(){
+  $("peek").innerHTML=av(U?U.a:D);$("mn").textContent=$("cn").textContent=U?"@"+U.n:"قاضٍ جديد";
+  const a=editing?D:U.a,n=done();
+  $("me").innerHTML=av(a)+`<div><b><bdi>${U&&!editing?"@"+U.n:okN($("un").value.trim())?"@"+$("un").value.trim():"اسمك هنا"}</bdi></b>${n===N?$("ph").textContent:`${n} من ${N} قضايا`}</div>`;
+  $("chip").innerHTML=U?av(U.a)+`<bdi>@${U.n}</bdi>`:"ملفك";$("mk").textContent=U?"ملفك الشخصي":"اصنع شخصيتك";
+  $("ed").hidden=!editing;$("view").hidden=editing;$("del").hidden=!U;
+  $("bad").innerHTML=[["أول حكم","احكم في قضية واحدة",n>0],["مستمع عادل","اختر حجة من كل طرف في قضية",S.some(s=>s.b!==null&&s.p.length&&s.d.length)],["عقل منفتح","غيّر حكمك بعد دليل مفاجئ",S.some(s=>s.b!==null&&s.a!==s.b)],["قاضي القضاة","أكمل القضايا العشر",n===N]].map(b=>`<li class="${b[2]?"on":""}"><b>${b[0]}</b><span>${b[2]?"حصلت عليه":b[1]}</span></li>`).join("");
+}
+function ops(){$("ops").innerHTML=O.map((o,i)=>`<div class="op" role="group" aria-label="${o[1]}"><span>${o[1]}</span><div>${o[2].map((t,j)=>`<button type="button" data-o="${i}" data-j="${j}" aria-label="${t}" title="${t}" aria-pressed="${D[i]===j}">${av(D.map((x,k)=>k===i?j:x))}</button>`).join("")}</div></div>`).join("")}
+function docket(){
+  $("docket").innerHTML=C.map((c,i)=>`<button data-i="${i}" aria-current="${i===cur}">${c.n}<small>${S[i].b!==null?V[S[i].b][0]:c.k}</small></button>`).join("");
+  const n=done();$("prog").textContent=n===N?"انتهت كل الجلسات":n?`حكمت في ${n} من ${N}`:"اختر قضية وابدأ";
+}
+function scale(){
+  const s=S[cur],x=s.p.length-s.d.length,a=x*6,y=Math.sin(a*Math.PI/180)*130;
+  $("beam").style.transform=`rotate(${a}deg)`;$("pp").style.transform=`translateY(${y}px)`;$("pd").style.transform=`translateY(${-y}px)`;
+  $("lean").textContent=!s.p.length&&!s.d.length?"اضغط على الحجج التي أقنعتك":x>0?"الكفة تميل إلى الادعاء":x<0?"الكفة تميل إلى الدفاع":"الكفتان متعادلتان";
+}
+const args=(k)=>C[cur][k].map((t,i)=>`<button class="arg" data-k="${k}" data-i="${i}" aria-pressed="${S[cur][k].includes(i)}"><i></i><span>${t}</span></button>`).join("");
+const vb=(on)=>V.map((v,i)=>`<button data-v="${i}" aria-pressed="${on===i}">${v[0]}<small>${v[1]}</small></button>`).join("");
+function after(){
+  const s=S[cur],c=C[cur];
+  $("v1").innerHTML=vb(s.a);$("tw").hidden=s.a===null;$("re").hidden=s.b===null;
+  if(s.a!==null){$("twt").textContent=c.t+" ما حكمك النهائي؟";$("v2").innerHTML=vb(s.b)}
+  if(s.b!==null){
+    const nx=S.findIndex(o=>o.b===null);
+    $("re").innerHTML=`<div><h3 tabindex="-1" id="reh">${s.a===s.b?"ثبتَّ على حكمك":"الدليل غيّر حكمك"}. ماذا حدث في الواقع؟</h3><p>${c.r}</p><p><a href="${c.u}" target="_blank" rel="noopener">المصدر: <bdi>${c.s}</bdi></a></p></div><div><h3>المفهوم: ${c.c}</h3><p>${c.e}</p></div>`+(nx<0?`<button class="btn" data-file="1">افتح ملفك واعرف نوعك</button>`:`<button class="btn" data-next="${nx}">القضية التالية: ${C[nx].n}</button>`);
+  }
+}
+function profile(){
+  const n=done(),q=[0,1,2].map(i=>S.filter(s=>s.b===i).length),ch=S.filter(s=>s.b!==null&&s.a!==s.b).length;
+  $("bars").innerHTML=V.map((v,i)=>`<div><span>${v[0]}<em style="font-style:normal">${q[i]}</em></span><u><b style="width:${q[i]/N*100}%"></b></u></div>`).join("");
+  $("reset").hidden=!S.some(s=>s.a!==null||s.p.length||s.d.length);$("copy").hidden=n<N;
+  const both=S.filter(s=>s.b!==null&&s.p.length&&s.d.length).length;$("tip").hidden=$("note").hidden=n<N;
+  $("meas").innerHTML=n?`<p><b>${Math.round((n-ch)/n*100)}%</b>ثبات على الرأي بعد الدليل</p><p><b>${both} من ${n}</b>قضايا اقتنعت فيها بحجج من الطرفين</p>`:"";
+  $("ps").textContent=n===N?"اكتمل ملفك. افتحه لترى نوعك كقاضٍ ونصيحتك.":U?`فيه شخصيتك وأوسمتك، و${n} من ${N} أحكام.`:"اصنع شخصيتك واختر اسم المستخدم، وستُحفظ أحكامك فيه.";
+  if(n<N){$("ph").textContent="أي قاضٍ أنت؟";$("pt").textContent=n?`بقي ${N-n===1?"حكم واحد":N-n===2?"حكمان":N-n+" أحكام"} ليكتمل ملفك.`:"احكم في القضايا العشر ليظهر نوعك ونصيحتك.";$("ml").textContent="رمزك يظهر هنا بعد القضية العاشرة.";$("mine").textContent="";user();return null}
+  const m=Math.max(...q),tie=q.filter(x=>x===m).length>1,top=ch===0?4:ch>=5?5:tie?3:q.indexOf(m);
+  const P=[
+["القاضي الصارم مع الآلة","ترى أن من يتخذ القرار يتحمل نتيجته، حتى لو كان خوارزمية.","قبل أن تدين النظام، اسأل من اختار بياناته ومن وافق على تشغيله. إيقاف الآلة لا يمنع تكرار الخطأ إن بقي القرار الذي صنعه."],
+["الباحث عن الإنسان","تنظر خلف الشاشة إلى من صمّم ووافق وتجاهل التحذير.","حدد الشخص والقرار بدقة، فعبارة «البشر مذنبون» قد تعني ألا يُحاسب أحد. واسأل أيضًا: هل كان بإمكانهم توقع الخطأ؟"],
+["المدافع عن التقنية","ترى الخطأ جزءًا من التطور، ولا تدين بسهولة.","ابدأ من المتضرر قبل التقنية: من يعوّضه، وكيف يعترض؟ الدفاع عن الابتكار أقوى حين يأتي معه حل لمن تأذى."],
+["القاضي المتوازن","لا تملك إجابة جاهزة، وتحكم في كل قضية بظروفها.","اكتب المبدأ الذي يجمع أحكامك في جملة واحدة. المرونة ميزة، لكن الناس يحتاجون أن يعرفوا على أي أساس تحكم."],
+["القاضي العنيد","لم يغيّر أي دليل مفاجئ حكمك. تعرف موقفك وتثبت عليه.","قبل الحكم اسأل نفسك: ما الدليل الذي سيغيّر رأيي؟ إن لم تجد إجابة، فربما تدافع عن موقفك أكثر مما تختبره."],
+["القاضي المتردد","تأخذ كل دليل جديد بجدية، وتراجع نفسك بلا حرج.","تغيير الرأي قوة حين يكون الدليل قويًا. قبل أن تغيّر حكمك، حدد ما الذي تغيّر: الوقائع نفسها، أم شعورك نحوها؟"]][top];
+  const lean=top>3?(tie?" توزعت أحكامك بالتساوي بين أكثر من طرف.":` وأكثر أحكامك: ${V[q.indexOf(m)][0]}.`):"";
+  $("ph").textContent=P[0];$("pt").textContent=P[1]+lean+(ch?` غيّرت حكمك ${times(ch)} بعد الدليل المفاجئ.`:"");
+  $("tt").textContent=P[2]+(both<N/2?" وجرّب أن تجد حجة مقنعة واحدة عند كل طرف قبل أن تحكم.":"");
+  $("ml").textContent="رمزك:";$("mine").textContent=(U?U.n+"-"+U.a.join(""):"MK")+"-"+S.map(s=>s.b+1).join("");user();
+  return `حكمت في 10 قضايا بمحكمة الذكاء الاصطناعي، وطلعت: «${P[0]}».\nرمزي للمقارنة: ${$("mine").textContent}\nأي قاضٍ أنت؟`;
+}
+function open(i){cur=i;const c=C[i];$("ct").textContent=c.n;$("cf").textContent=c.f;$("ap").innerHTML=args("p");$("ad").innerHTML=args("d");docket();scale();after()}
+const go=e=>{e.focus({preventScroll:true});e.scrollIntoView({block:"start"})};
+
+$("docket").onclick=e=>{const b=e.target.closest("button");if(b){open(+b.dataset.i);$("docket").children[cur].focus()}};
+$("case").onclick=e=>{
+  const b=e.target.closest("button");if(!b)return;const s=S[cur];
+  if(b.dataset.file)openF();
+  else if(b.dataset.k){const l=s[b.dataset.k],i=+b.dataset.i,at=l.indexOf(i);at<0?l.push(i):l.splice(at,1);b.setAttribute("aria-pressed",at<0);scale();profile();save()}
+  else if(b.dataset.next){open(+b.dataset.next);go($("ct"))}
+  else if(b.dataset.v){
+    const v=+b.dataset.v,one=b.parentNode.id==="v1";
+    if(one){s.a=v;s.b=null}else s.b=v;
+    after();docket();profile();save();$("cr").textContent="";$("diff").innerHTML="";$("fr").innerHTML="";go($(one?"twh":"reh"));
+  }
+};
+const FD=$("file");let FT;
+function openF(still){if(FD.open)return;clearTimeout(FT);FD.className=still?"":"play";FD.showModal();FD.scrollTop=0;document.documentElement.style.overflow="hidden"}
+function closeF(then){if(!FD.open||FD.className==="shut")return;FD.scrollTop=0;FD.className="shut";FT=setTimeout(()=>{FD.close();FD.className="";document.documentElement.style.overflow="";then?.()},matchMedia("(prefers-reduced-motion:reduce)").matches?0:480)}
+FD.addEventListener("cancel",e=>{e.preventDefault();closeF()});
+FD.addEventListener("close",()=>{document.documentElement.style.overflow=""});
+$("closef").onclick=()=>closeF();$("openf").onclick=$("mini").onclick=()=>openF();
+for(const i of["chip","mk"])$(i).onclick=e=>{e.preventDefault();openF()};
+$("copy").onclick=async()=>{const t=profile();try{await navigator.clipboard.writeText(t);$("cmsg").textContent="نُسخت نتيجتك."}catch{$("cmsg").textContent=t}};
+$("reset").onclick=()=>{S=blank();save();open(0);profile();$("cmsg").textContent="";$("cr").textContent="";$("diff").innerHTML="";$("fr").innerHTML="";closeF(()=>go($("ct")))};
+$("ops").onclick=e=>{const b=e.target.closest("button");if(!b)return;const{o,j}=b.dataset;D[o]=+j;ops();user();$("ops").querySelector(`[data-o="${o}"][data-j="${j}"]`).focus()};
+$("rnd").onclick=()=>{D=O.map(o=>Math.floor(Math.random()*o[2].length));ops();user()};
+$("un").oninput=()=>{$("ue").textContent="";user()};
+$("ed").onsubmit=e=>{e.preventDefault();const n=$("un").value.trim();if(!okN(n)){$("ue").textContent="اكتب من 3 إلى 15 خانة: حروف إنجليزية أو أرقام أو _";return $("un").focus()}
+  U={n,a:[...D]};let ok=true;try{localStorage.setItem(UK,JSON.stringify(U))}catch{ok=false}editing=false;profile();$("vh").textContent=ok?"أوسمتك":"أوسمتك (المتصفح منع الحفظ)";$("vh").focus({preventScroll:true});FD.scrollTo(0,0)};
+$("edit").onclick=()=>{editing=true;D=[...U.a];$("un").value=U.n;ops();user();$("un").focus()};
+$("del").onclick=()=>{U=null;try{localStorage.removeItem(UK)}catch{}$("un").value="";profile();$("ue").textContent="حُذف ملفك. أحكامك باقية."};
+$("cf2").onsubmit=e=>{
+  e.preventDefault();$("diff").innerHTML="";$("fr").innerHTML="";
+  const m=$("code").value.trim().match(/^(?:(?:MK-?)?|([a-z0-9_]{3,15})-(\d{5})-)([123]{6}|[123]{10})$/i),fa=m&&m[2]?[...m[2]].map(Number):null;
+  if(!m||fa&&!okA(fa))return $("cr").textContent="تأكد من نسخ الرمز كاملًا، مثل noura-01201-1231231231.";
+  if(done()<N)return $("cr").textContent="أكمل قضاياك العشر أولًا لتتم المقارنة.";
+  if(fa)$("fr").innerHTML=`<div class="fr">${av(fa)}<bdi>@${m[1]}</bdi></div>`;
+  const f=[...m[3]].map(x=>x-1),L=f.length,df=f.map((x,i)=>i).filter(i=>f[i]!==S[i].b);
+  $("cr").textContent=df.length?`اتفقتما في ${L-df.length} من ${L}. واختلفتما هنا:`:"اتفقتما في كل القضايا.";
+  $("diff").innerHTML=df.map(i=>`<li><b>${C[i].n}</b><br>أنت: ${V[S[i].b][0]}، صديقك: ${V[f[i]][0]}</li>`).join("");
+};
+addEventListener("pointermove",e=>{const r=$("bot").getBoundingClientRect();if(r.bottom<0)return;const x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/3,l=Math.hypot(x,y)||1,k=Math.min(1,l/200)*12;$("eyes").setAttribute("transform",`translate(${x/l*k} ${y/l*k})`)},{passive:true});
+function start(d){
+  try{const x=JSON.parse(localStorage.getItem(K));if(valid(x))S=pad(x)}catch{}
+  try{const u=JSON.parse(localStorage.getItem(UK));if(okU(u))U=u}catch{}
+  if(d&&valid(d.S))S=pad(d.S);if(d&&okU(d.U))U=d.U;
+  if(U){D=[...U.a];editing=false;$("un").value=U.n}
+  if(d&&d.editing){editing=true;if(okA(d.D))D=d.D;$("un").value=d.un||""}ops();
+  if(d&&d.code)$("code").value=d.code;
+  const n=S.findIndex(s=>s.b===null);
+  open(d&&C[d.cur]?d.cur:Math.max(0,n));profile();if(d&&d.file)openF(true);
+}
+const h=window.claude?.hot;h?.snapshot?.(()=>({S,cur,code:$("code").value,U,D,editing,un:$("un").value,file:FD.open}));
+h?.ready?h.ready(start):start(h?.data??{});
+}
+</script>
+</body>
+</html>
